@@ -1,0 +1,36 @@
+{
+  "orders": {
+    "ORD-1001": {
+      "customer_id": "CUST-101",
+      "product": "Laptop",
+      "status": "Delivered"
+    },
+    "ORD-1002": {
+      "customer_id": "CUST-102",
+      "product": "Monitor",
+      "status": "Shipped"
+    }
+  },
+  "refunds": {
+    "ORD-1001": {
+      "status": "Approved",
+      "amount": 1200,
+      "estimated_days": "3-5 business days"
+    },
+    "ORD-1002": {
+      "status": "Not requested",
+      "amount": 0,
+      "estimated_days": "N/A"
+    }
+  },
+  "customers": {
+    "CUST-101": {
+      "name": "John",
+      "tier": "Gold"
+    },
+    "CUST-102": {
+      "name": "Sarah",
+      "tier": "Standard"
+    }
+  }
+}
